@@ -8,7 +8,7 @@ questions
 6. lav et minimum implementations eksempel, med community assets (hosted på din github page)
 
 
-Rive: C++-runtime, JavaScript/TypeScript og WebAssembly på nettet (Rive er en realtidsmotor til interaktiv 2D-vektorgrafik. Animation, state machines og interaktion ligger i samme fil og afvikles af en C++-baseret runtime).
+1. Rive: C++-runtime, JavaScript/TypeScript og WebAssembly på nettet (Rive er en realtidsmotor til interaktiv 2D-vektorgrafik. Animation, state machines og interaktion ligger i samme fil og afvikles af en C++-baseret runtime).
 
 Spline: JavaScript-runtime og native runtimes til interaktive 3D-scener (Spline er primært en realtidsplatform til interaktiv 3D. På web indlæser dens JavaScript-runtime en scene og tegner den på et canvas med WebGPU eller WebGL).
 
